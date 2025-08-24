@@ -235,18 +235,6 @@ SQLite database is automatically created on first run. For production, consider:
 - MySQL
 - MongoDB
 
-## Contributing
-
-1. Fork the repository
-2. Create a feature branch
-3. Make your changes
-4. Test thoroughly
-5. Submit a pull request
-
-## License
-
-This project is open source and available under the MIT License.
-
 ## Support
 
 For questions or issues:
@@ -255,14 +243,4 @@ For questions or issues:
 3. Ensure all dependencies are installed
 4. Check that both frontend and backend servers are running
 
-## Demo Features for Hackathon
 
-The application includes several "wow factor" features perfect for demonstration:
-
-1. **Photo Magic**: Take a picture of any dish → instant complete recipe
-2. **Voice Cooking**: Completely hands-free cooking experience
-3. **Smart AI**: Ingredient-based suggestions with intelligence
-4. **Cultural Discovery**: Explore authentic world cuisines
-5. **Leftover Genius**: Transform leftovers into gourmet meals
-
-Perfect for showing the power of AI in everyday cooking!
